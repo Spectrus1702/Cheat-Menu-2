@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>CheatMenu_dev</AssemblyName>
+    <RootNamespace>CheatMenu.BuildTest</RootNamespace>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <AssemblyVersion>2.3.4.0</AssemblyVersion>
+    <FileVersion>2.3.4.0</FileVersion>
+    <Version>2.3.4.0</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Unity engine -->
+    <Reference Include="$(GameManagedPath)\UnityEngine.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.CoreModule.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.IMGUIModule.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.InputLegacyModule.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.ImageConversionModule.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.UI.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.TextRenderingModule.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.UIModule.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.PhysicsModule.dll" />
+    <Reference Include="$(GameManagedPath)\Unity.TextMeshPro.dll" />
+    <Reference Include="$(GameManagedPath)\Unity.InputSystem.dll" />
+    <Reference Include="$(GameManagedPath)\UnityEngine.JSONSerializeModule.dll" />
+    <Reference Include="$(GameManagedPath)\Unity.Netcode.Runtime.dll" />
+
+    <!-- Game assembly -->
+    <Reference Include="$(GameManagedPath)\Assembly-CSharp.dll" />
+
+    <!-- BepInEx -->
+    <Reference Include="$(BepInExCorePath)\0Harmony.dll" />
+    <Reference Include="$(BepInExCorePath)\BepInEx.dll" />
+    <Reference Include="$(BepInExCorePath)\BepInEx.Harmony.dll" />
+  </ItemGroup>
+
+</Project>

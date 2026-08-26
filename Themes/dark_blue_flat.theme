@@ -1,0 +1,23 @@
+[info]
+name = Dark Blue Flat
+
+[color]
+winBg = #1A1C24
+dark = #24262E
+darkAlt = #292C34
+hover = #383C46
+sel = #26598C
+btnBg = #1F2128
+accent = #3388E6
+border = #5A5E6A
+borderLight = #383C46
+txt = #D9D9D9
+icon = #C0C0C0
+txtDim = #999999
+iconDim = #646464
+txtMuted = #A8A8A8
+txtGold = #FFD980
+toggleOn = #73B3F2
+amber = #804D00
+scrollBg = #14151A
+scrollThumb = #666A75
